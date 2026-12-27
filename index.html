@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ELR Logistics – Call Jeremy | Heavy Equipment Transport</title>
+<meta name="description" content="Heavy equipment, trucks, trailers and container transport across the lower 48. Call or text Jeremy at 828-237-3868 for a quote in under 1 hour.">
+<meta name="theme-color" content="#0d0d0d">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{--orange:#ff7a00;--black:#0d0d0d;--panel:#1a1a1a;--line:#2a2a2a;--text:#f4f4f4;--muted:#b5b5b5}
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--black);color:var(--text);font-family:Poppins,system-ui,-apple-system,sans-serif;line-height:1.5}
+  a{color:inherit}
+  .wrap{max-width:960px;margin:0 auto;padding:0 20px}
+  h1,h2,.brand{font-family:Anton,Impact,sans-serif;font-weight:400;letter-spacing:.5px;text-transform:uppercase;margin:0}
+  header{padding:16px 0;border-bottom:1px solid var(--line)}
+  header .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px}
+  .brand{font-size:26px;line-height:1}
+  .brand small{display:block;font-family:Poppins,sans-serif;font-weight:700;font-size:11px;letter-spacing:4px;color:var(--orange);margin-top:4px}
+  .es{font-size:12px;font-weight:600;border:1px solid var(--orange);color:var(--orange);padding:4px 10px;border-radius:99px;white-space:nowrap}
+
+  .hero{position:relative;min-height:440px;display:flex;align-items:flex-end;
+        background:linear-gradient(180deg,rgba(13,13,13,.25) 0%,rgba(13,13,13,.85) 50%,var(--black) 100%),url(img/skidsteer-container.jpg) center/cover}
+  .hero .wrap{padding-top:120px;padding-bottom:24px}
+  .hero h1{font-size:clamp(40px,11vw,76px);line-height:.95}
+  .hero h1 span{color:var(--orange)}
+  .hero p{font-size:17px;color:#e6e6e6;margin:12px 0 0;max-width:560px}
+
+  .cta{display:grid;gap:12px;margin:22px 0 8px}
+  .btn{display:flex;align-items:center;justify-content:center;gap:10px;text-decoration:none;font-weight:700;font-size:19px;
+       padding:17px 18px;border-radius:12px;border:2px solid var(--orange);transition:transform .1s}
+  .btn:active{transform:scale(.98)}
+  .btn svg{width:22px;height:22px;flex:none}
+  .btn.primary{background:var(--orange);color:#000}
+  .btn.ghost{background:transparent;color:var(--text)}
+  .row2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  .row2 .btn{font-size:16px;padding:15px 10px}
+  .hero .phone-line{text-align:center;font-family:Anton,Impact,sans-serif;font-size:44px;letter-spacing:1px;margin:6px 0 0}
+  .phone-line a{text-decoration:none}
+  .hero .hint{text-align:center;color:var(--muted);font-size:13px;margin:2px 0 0}
+
+  section{padding:40px 0;border-top:1px solid var(--line)}
+  h2{font-size:34px;margin-bottom:18px}
+  h2 span{color:var(--orange)}
+  .why{display:grid;gap:10px;grid-template-columns:1fr;padding:0;margin:0;list-style:none}
+  .why li{background:var(--panel);border-radius:10px;padding:14px 16px;font-weight:600;display:flex;gap:10px;align-items:flex-start}
+  .why li b{color:var(--orange);font-size:18px;line-height:1.3}
+
+  .gallery{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  .gallery figure{margin:0;position:relative;border-radius:10px;overflow:hidden;aspect-ratio:1/1;background:#222}
+  .gallery img{width:100%;height:100%;object-fit:cover;display:block}
+  .gallery figcaption{position:absolute;left:0;right:0;bottom:0;padding:22px 10px 8px;font-weight:700;font-size:14px;
+                      background:linear-gradient(transparent,rgba(0,0,0,.85))}
+
+  .chips{display:flex;flex-wrap:wrap;gap:8px}
+  .chip{background:var(--panel);border:1px solid var(--line);padding:9px 14px;border-radius:99px;font-weight:600;font-size:15px}
+  .chip i{font-style:normal;color:var(--orange)}
+
+  form{background:var(--panel);border-radius:14px;padding:18px;display:grid;gap:12px}
+  label{font-size:13px;font-weight:600;color:var(--muted);display:grid;gap:5px}
+  input,textarea{font:inherit;font-size:16px;color:var(--text);background:#0f0f0f;border:1px solid #333;border-radius:10px;padding:13px 12px;width:100%}
+  input:focus,textarea:focus{outline:2px solid var(--orange);border-color:transparent}
+  textarea{min-height:70px;resize:vertical}
+  form .btn{font-size:17px;padding:15px;cursor:pointer;font-family:inherit}
+  .pay{color:var(--muted);font-size:15px}
+
+  footer{border-top:1px solid var(--line);padding:28px 0 110px;color:var(--muted);font-size:12.5px}
+  footer b{color:var(--text)}
+  .sticky{position:fixed;left:0;right:0;bottom:0;padding:10px 14px calc(10px + env(safe-area-inset-bottom));
+          background:rgba(13,13,13,.94);backdrop-filter:blur(6px);border-top:1px solid var(--line);display:grid;grid-template-columns:1fr 1fr;gap:10px;z-index:9}
+  .sticky .btn{font-size:16px;padding:13px}
+
+  @media (min-width:760px){
+    .why{grid-template-columns:1fr 1fr}
+    .gallery{grid-template-columns:repeat(3,1fr)}
+    .sticky{display:none}
+    footer{padding-bottom:40px}
+    .cta{max-width:520px}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <div class="brand">ELR Logistics LLC<small>HEAVY HAUL</small></div>
+    <div class="es">Hablamos español</div>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="wrap">
+    <h1>Need heavy equipment <span>moved?</span></h1>
+    <p>Tractors, excavators, trucks, trailers, containers &amp; attachments, anywhere in the lower 48. Talk directly to me, not a call center.</p>
+
+    <div class="cta">
+      <a class="btn primary" id="callBtn" href="tel:+18282373868">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg>
+        Call Jeremy now
+      </a>
+      <div class="row2">
+        <a class="btn ghost" id="textBtn" href="sms:+18282373868">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20 2H4a2 2 0 0 0-2 2v18l4-4h14a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2zM7 9h10v2H7zm6 5H7v-2h6zm4-6H7V6h10z"/></svg>
+          Text me
+        </a>
+        <a class="btn ghost" href="jeremy-elr-logistics.vcf" download>
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 12a4 4 0 1 0-4-4 4 4 0 0 0 4 4zm0 2c-2.7 0-8 1.3-8 4v2h10.3a6 6 0 0 1-.3-2 6 6 0 0 1 1.1-3.5A17 17 0 0 0 12 14zm7 0v3h3v2h-3v3h-2v-3h-3v-2h3v-3z"/></svg>
+          Save contact
+        </a>
+      </div>
+      <p class="phone-line"><a href="tel:+18282373868">828-237-3868</a></p>
+      <p class="hint">Jeremy · ELR Logistics · Quotes in under 1 hour</p>
+    </div>
+  </div>
+</div>
+
+<section>
+  <div class="wrap">
+    <h2>Why <span>ELR?</span></h2>
+    <ul class="why">
+      <li><b>✓</b> Fast quotes, under 1 hour</li>
+      <li><b>✓</b> Fully vetted &amp; insured carriers</li>
+      <li><b>✓</b> Specialists in oversize &amp; heavy haul</li>
+      <li><b>✓</b> Nationwide coverage, 48 states</li>
+      <li><b>✓</b> Pay at delivery: cash, Zelle, card or wire</li>
+      <li><b>✓</b> Bilingual service (English / Español)</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>What we <span>move</span></h2>
+    <div class="gallery">
+      <figure><img src="img/tractor.jpg" alt="Tractor loaded on a step deck" loading="lazy"><figcaption>Tractors &amp; farm equipment</figcaption></figure>
+      <figure><img src="img/excavator-container.jpg" alt="Mini excavator and office container on a flatbed" loading="lazy"><figcaption>Excavators &amp; containers</figcaption></figure>
+      <figure><img src="img/skidsteer-container.jpg" alt="Skid steer and container on a step deck" loading="lazy"><figcaption>Skid steers &amp; attachments</figcaption></figure>
+      <figure><img src="img/baler.jpg" alt="Tractor and baler on a step deck" loading="lazy"><figcaption>Balers &amp; ag machinery</figcaption></figure>
+      <figure><img src="img/semis-driveaway.jpg" alt="Semi trucks being transported" loading="lazy"><figcaption>Trucks &amp; semis</figcaption></figure>
+      <figure><img src="img/boomlift.jpg" alt="Boom lift loaded on a trailer" loading="lazy"><figcaption>Lifts &amp; construction</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Trailers <span>we use</span></h2>
+    <div class="chips">
+      <span class="chip"><i>●</i> Hotshot</span>
+      <span class="chip"><i>●</i> Flatbed</span>
+      <span class="chip"><i>●</i> Step deck</span>
+      <span class="chip"><i>●</i> RGN / Lowboy</span>
+      <span class="chip"><i>●</i> Drive-away</span>
+      <span class="chip"><i>●</i> Power only</span>
+      <span class="chip"><i>●</i> Oversize / permits</span>
+    </div>
+  </div>
+</section>
+
+<section id="quote">
+  <div class="wrap">
+    <h2>Get a <span>quote</span></h2>
+    <form id="quoteForm" onsubmit="return false">
+      <label>Your name / company<input id="q_name" autocomplete="organization" placeholder="John – Smith Farms"></label>
+      <label>Pickup (city, state or ZIP)<input id="q_from" placeholder="Albany, GA 31701"></label>
+      <label>Delivery (city, state or ZIP)<input id="q_to" placeholder="Dallas, TX"></label>
+      <label>What is it? (year, make, model)<input id="q_what" placeholder="2019 CAT 320 excavator"></label>
+      <label>Size / weight / notes (optional)<textarea id="q_notes" placeholder="Approx. 50,000 lbs, ready Monday"></textarea></label>
+      <button class="btn primary" type="button" id="sendText">Send by text</button>
+      <button class="btn ghost" type="button" id="sendEmail">Send by email</button>
+      <p class="pay" style="margin:0">Your request goes straight to my phone or inbox. I'll answer with a price, usually in under 1 hour.</p>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p><b>Jeremy · ELR Logistics LLC</b><br>
+      <a href="tel:+18282373868">828-237-3868</a> · <a href="mailto:Jeremy28@elrlogistics.com">Jeremy28@elrlogistics.com</a><br>
+      17350 Humphreys Pkwy Unit 15204, Santa Clarita, CA 91387</p>
+    <p>ELR Logistics LLC · MC-1801446 · Licensed property broker. Transportation is performed by vetted, fully insured motor carriers.</p>
+  </div>
+</footer>
+
+<div class="sticky">
+  <a class="btn primary" href="tel:+18282373868">Call</a>
+  <a class="btn ghost" id="textBtn2" href="sms:+18282373868">Text</a>
+</div>
+
+<script>
+  var PHONE = '+18282373868', EMAIL = 'Jeremy28@elrlogistics.com';
+  // Which poster sent this person? QR codes add ?p=1 ... ?p=7
+  var p = (new URLSearchParams(location.search).get('p') || '').replace(/[^A-Za-z0-9-]/g, '').slice(0, 12);
+  var from = p ? ' (poster #' + p + ')' : '';
+  function sms(body){ return 'sms:' + PHONE + '?&body=' + encodeURIComponent(body); }
+  var hello = 'Hi Jeremy, I saw your ELR Logistics poster' + from + '. I need a quote to move: ';
+  document.getElementById('textBtn').href = sms(hello);
+  document.getElementById('textBtn2').href = sms(hello);
+
+  function v(id){ return document.getElementById(id).value.trim(); }
+  function quoteText(){
+    return 'Hi Jeremy, quote request' + from + ':\n' +
+      'Name: ' + v('q_name') + '\n' +
+      'Pickup: ' + v('q_from') + '\n' +
+      'Delivery: ' + v('q_to') + '\n' +
+      'Equipment: ' + v('q_what') + '\n' +
+      (v('q_notes') ? 'Notes: ' + v('q_notes') : '');
+  }
+  document.getElementById('sendText').onclick = function(){ location.href = sms(quoteText()); };
+  document.getElementById('sendEmail').onclick = function(){
+    location.href = 'mailto:' + EMAIL + '?subject=' + encodeURIComponent('Quote request' + from + ' – ' + v('q_what')) +
+                    '&body=' + encodeURIComponent(quoteText());
+  };
+</script>
+</body>
+</html>
