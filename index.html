@@ -195,7 +195,7 @@
   var PHONE = '+18282373868', EMAIL = 'Jeremy28@elrlogistics.com';
   // Which poster sent this person? QR codes add ?p=1 ... ?p=7
   var p = (new URLSearchParams(location.search).get('p') || '').replace(/[^A-Za-z0-9-]/g, '').slice(0, 12);
-  var from = p ? ' (poster #' + p + ')' : '';
+  var from = p ? ' (poster ' + p + ')' : '';
   function sms(body){ return 'sms:' + PHONE + '?&body=' + encodeURIComponent(body); }
   var hello = 'Hi Jeremy, I saw your ELR Logistics poster' + from + '. I need a quote to move: ';
   document.getElementById('textBtn').href = sms(hello);
